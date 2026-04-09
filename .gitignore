@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+*.jar
+
+# Build output
+build/
+dist/
+out/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/private/
+nb-configuration.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
