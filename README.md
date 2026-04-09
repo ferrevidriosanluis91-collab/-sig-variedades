@@ -135,4 +135,4 @@ MySQL (sig_variedades)
 
 ## 👥 Autor
 Proyecto desarrollado como parte del programa de formación SENA  
-Tecnología en Análisis y Desarrollo de Software — Ficha 228118
+Tecnología en Análisis y Desarrollo de Software — Ficha 3118494
